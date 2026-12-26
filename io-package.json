@@ -149,12 +149,12 @@
     "dataSource": "poll",
     "dependencies": [
       {
-        "js-controller": ">=6.0.11"
+        "js-controller": ">=7.2.5"
       }
     ],
     "globalDependencies": [
       {
-        "admin": ">=7.8.23"
+        "admin": ">=8.3.5"
       }
     ],
     "adminUI": {
