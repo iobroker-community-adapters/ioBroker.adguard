@@ -23,7 +23,7 @@
     "node": ">=22.22.2"
   },
   "dependencies": {
-    "@iobroker/adapter-core": "^3.4.3",
+    "@iobroker/adapter-core": "^3.5.0",
     "axios": "^1.15.2"
   },
   "devDependencies": {
